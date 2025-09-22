@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <!-- Discord Embed Info -->
+    <meta property="og:title" content="PLS DONATE">
+    <meta property="og:description" content="Join my PLS DONATE server on Roblox!">
+    <meta property="og:image" content="https://tr.rbxcdn.com/ee5897f8c7a1fd86c58519779f5b39d2/768/432/Image/Png">
+    <meta property="og:url" content="https://www.roblox.com/share?code=bde0650d750857438dea25e69f8deb2a&type=Server">
+    <meta name="theme-color" content="#5bc0de">
+  </head>
+  <body>
+    <script>
+      // Redirects instantly to your VIP server
+      window.location.href = "https://www.roblox.com/share?code=bde0650d750857438dea25e69f8deb2a&type=Server";
+    </script>
+  </body>
+</html>
+
